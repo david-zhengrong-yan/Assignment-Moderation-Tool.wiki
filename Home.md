@@ -2,7 +2,7 @@
 
 Welcome to the Assignment-Moderation-Tool wiki!
 
-## Client & Rerquirements
+## Client & Requirements
 
 
 
